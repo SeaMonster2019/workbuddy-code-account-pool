@@ -1,6 +1,6 @@
 > 语言 / Language: **中文** | [English](README_EN.md)
 
-> ⚠️ **第三方声明**：本扩展为第三方工具，与腾讯云 WorkBuddy Code 官方无关联、未经官方授权；历史名称 CodeBuddy 仅用于说明兼容旧版本。
+> ⚠️ **第三方声明**：本扩展为第三方工具，与腾讯云 WorkBuddy Code 官方无关联；历史名称 CodeBuddy 仅用于说明兼容旧版本。
 
 <p align="center">
   <img src="resources/codebuddy-pool-icon-v2.png" alt="WorkBuddy Code Account Pool" width="128" />
@@ -133,4 +133,4 @@ npm run package
 - 本项目参考了 [dingminhua/dsh-connect-workbuddy](https://github.com/dingminhua/dsh-connect-workbuddy) 的账号迁移格式与排序思路。
 ## 风险提示与免责声明
 
-本扩展为第三方工具，与腾讯云 WorkBuddy Code 官方无关联、未经官方授权；历史名称 CodeBuddy 仅用于说明兼容旧版本。本扩展仅供个人学习与效率工具研究使用，通过本机用户自有的 WorkBuddy Code 登录凭据访问对应接口，也不内置、不上传、不共享任何账号凭据。请自行评估调用非官方接口的风险。
+本扩展为第三方工具，与腾讯云 WorkBuddy Code 官方无关联；历史名称 CodeBuddy 仅用于说明兼容旧版本。本扩展仅供个人学习与效率工具研究使用，通过本机用户自有的 WorkBuddy Code 登录凭据访问对应接口，也不内置、不上传、不共享任何账号凭据。请自行评估调用非官方接口的风险。

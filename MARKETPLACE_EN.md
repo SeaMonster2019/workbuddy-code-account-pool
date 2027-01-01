@@ -1,6 +1,6 @@
 > Language / 语言: [中文](https://github.com/SeaMonster2019/workbuddy-code-account-pool/blob/main/MARKETPLACE.md) | **English**
 
-> ⚠️ **Third-party notice**: This is an unofficial third-party extension, not affiliated with or authorized by Tencent Cloud WorkBuddy Code. "CodeBuddy" is used only to describe compatibility with older versions.
+> ⚠️ **Third-party notice**: This is an unofficial third-party extension, not affiliated with Tencent Cloud WorkBuddy Code. "CodeBuddy" is used only to describe compatibility with older versions.
 
 <p align="center">
   <img src="resources/icon.png" alt="WorkBuddy Code Account Pool" width="128" />
@@ -8,7 +8,7 @@
 
 # WorkBuddy Code Account Pool
 
-Unofficial third-party tool: manage multiple WorkBuddy Code accounts in VS Code — live credit monitoring, expiry reminders, seamless switching, automatic check-in, plus automated Buddy travel. Not affiliated with or authorized by Tencent Cloud WorkBuddy Code.
+Unofficial third-party tool: manage multiple WorkBuddy Code accounts in VS Code — live credit monitoring, expiry reminders, seamless switching, automatic check-in, plus automated Buddy travel. Not affiliated with Tencent Cloud WorkBuddy Code.
 
 ## Key Features
 
@@ -71,7 +71,7 @@ All credentials are stored in VS Code's `SecretStorage`. This extension does not
 - Issues: https://github.com/SeaMonster2019/workbuddy-code-account-pool/issues
 - Downloads: https://github.com/SeaMonster2019/workbuddy-code-account-pool/releases
 
-This is an unofficial third-party extension, not affiliated with or authorized by Tencent Cloud WorkBuddy Code. "CodeBuddy" is used only to describe compatibility with older versions, and the extension is intended only for personal learning and productivity research.
+This is an unofficial third-party extension, not affiliated with Tencent Cloud WorkBuddy Code. "CodeBuddy" is used only to describe compatibility with older versions, and the extension is intended only for personal learning and productivity research.
 
 ## Support This Project
 

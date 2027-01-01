@@ -1,6 +1,6 @@
 > Language / 语言: **中文** | [English](https://github.com/SeaMonster2019/workbuddy-code-account-pool/blob/main/MARKETPLACE_EN.md)
 
-> ⚠️ **第三方声明**：本扩展为第三方工具，与腾讯云 WorkBuddy Code 官方无关联、未经官方授权；历史名称 CodeBuddy 仅用于说明兼容旧版本。
+> ⚠️ **第三方声明**：本扩展为第三方工具，与腾讯云 WorkBuddy Code 官方无关联；历史名称 CodeBuddy 仅用于说明兼容旧版本。
 
 <p align="center">
   <img src="resources/icon.png" alt="WorkBuddy Code Account Pool" width="128" />
@@ -8,7 +8,7 @@
 
 # WorkBuddy Code Account Pool
 
-第三方非官方工具：把 WorkBuddy Code 的多个账号统一管理在 VS Code 里——实时查看积分、临期提醒、无感切换、自动签到，以及 Buddy 自动旅行托管。与腾讯云 WorkBuddy Code 官方无关联、未经官方授权。
+第三方非官方工具：把 WorkBuddy Code 的多个账号统一管理在 VS Code 里——实时查看积分、临期提醒、无感切换、自动签到，以及 Buddy 自动旅行托管。与腾讯云 WorkBuddy Code 官方无关联。
 
 ## 核心能力
 
@@ -69,7 +69,7 @@
 - 问题反馈：https://github.com/SeaMonster2019/workbuddy-code-account-pool/issues
 - 版本下载：https://github.com/SeaMonster2019/workbuddy-code-account-pool/releases
 
-本扩展为第三方工具，与腾讯云 WorkBuddy Code 官方无关联、未经官方授权；历史名称 CodeBuddy 仅用于说明兼容旧版本，仅供个人学习与效率工具研究使用。
+本扩展为第三方工具，与腾讯云 WorkBuddy Code 官方无关联；历史名称 CodeBuddy 仅用于说明兼容旧版本，仅供个人学习与效率工具研究使用。
 
 ## 支持项目
 
