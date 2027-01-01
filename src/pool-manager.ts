@@ -527,7 +527,7 @@ export class AccountPoolManager implements vscode.Disposable {
           ? `已同步并新增 ${added} 个本机账号（当前共 ${this.credentials.size} 个）`
           : `本机扫描完成，未发现新账号（当前共 ${this.credentials.size} 个）`;
       this.writeLog('info', '本地同步', msg);
-      void vscode.window.showInformationMessage(`CodeBuddy 账号池：${msg}`);
+      void vscode.window.showInformationMessage(`WorkBuddy Code 账号池：${msg}`);
     }
     return added;
   }
@@ -602,7 +602,7 @@ export class AccountPoolManager implements vscode.Disposable {
 
     const name = preferredAccountName(cred);
     this.writeLog('success', '扫码登录', `成功添加账号「${name}」`, name);
-    void vscode.window.showInformationMessage(`CodeBuddy 账号池：已添加账号「${name}」`);
+    void vscode.window.showInformationMessage(`WorkBuddy Code 账号池：已添加账号「${name}」`);
     await this.refreshSingleAccount(cred.id, { runAutoTasks: true });
   }
 
@@ -621,7 +621,7 @@ export class AccountPoolManager implements vscode.Disposable {
 
   async importAccountsInteractive(): Promise<void> {
     const picked = await vscode.window.showOpenDialog({
-      title: '选择要导入的 CodeBuddy / WorkBuddy 账号池 JSON 文件',
+      title: '选择要导入的 WorkBuddy Code（含旧版 CodeBuddy）账号池 JSON 文件',
       canSelectMany: false,
       filters: { JSON: ['json'] },
     });
@@ -647,7 +647,7 @@ export class AccountPoolManager implements vscode.Disposable {
 
       const msg = `成功导入 ${imported.length} 个账号${skipped > 0 ? `（跳过 ${skipped} 条）` : ''}`;
       this.writeLog('success', '导入账号', msg);
-      void vscode.window.showInformationMessage(`CodeBuddy 账号池：${msg}`);
+      void vscode.window.showInformationMessage(`WorkBuddy Code 账号池：${msg}`);
       void this.refreshAllAccounts({ runAutoTasks: true, silentNotifications: true });
     } catch (err: unknown) {
       const message = err instanceof Error ? err.message : String(err);
@@ -663,7 +663,7 @@ export class AccountPoolManager implements vscode.Disposable {
       return;
     }
     const target = await vscode.window.showSaveDialog({
-      title: '导出 CodeBuddy 账号池凭据（包含敏感令牌，请妥善保管）',
+      title: '导出 WorkBuddy Code 账号池凭据（包含敏感令牌，请妥善保管）',
       defaultUri: vscode.Uri.file(`codebuddy-accounts-${localDayKey()}.json`),
       filters: { JSON: ['json'] },
     });
@@ -762,8 +762,8 @@ export class AccountPoolManager implements vscode.Disposable {
 
       this.state.activeAccountId = cred.id;
       await this.saveState();
-      this.writeLog('success', '切换账号', `已无感切换 VS Code CodeBuddy 至「${name}」`, name);
-      void vscode.window.showInformationMessage(`已切换 CodeBuddy 账号至：${name}`);
+      this.writeLog('success', '切换账号', `已无感切换 VS Code WorkBuddy Code 至「${name}」`, name);
+      void vscode.window.showInformationMessage(`已切换 WorkBuddy Code 账号至：${name}`);
       return true;
     } catch (err) {
       const msg = err instanceof Error ? err.message : String(err);
@@ -1052,7 +1052,7 @@ export class AccountPoolManager implements vscode.Disposable {
     if (this.state.activeAccountId !== cred.id) {
       const switched = await switchIdeToAccount(cred, (m) => this.logChannel.appendLine(m));
       if (!switched.ok) {
-        return { ok: false, message: switched.error ?? '切换 CodeBuddy 账号失败' };
+        return { ok: false, message: switched.error ?? '切换 WorkBuddy Code 账号失败' };
       }
       this.state.activeAccountId = cred.id;
       await this.saveState();
@@ -1177,7 +1177,7 @@ export class AccountPoolManager implements vscode.Disposable {
               ? { ok: true, via: `direct-chat:${fallback.model}` }
               : {
                   ok: false,
-                  message: `CodeBuddy 命令失败：${result.message ?? '未知'}；直连失败：${fallback.message ?? '未知'}`,
+                  message: `WorkBuddy Code 命令失败：${result.message ?? '未知'}；直连失败：${fallback.message ?? '未知'}`,
                 };
           }
           if (result.ok) {

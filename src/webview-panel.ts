@@ -33,7 +33,7 @@ export class PoolWebviewPanel implements vscode.Disposable {
 
     const panel = vscode.window.createWebviewPanel(
       'codebuddyPool.manager',
-      'CodeBuddy 账号池',
+      'WorkBuddy Code Account Pool',
       vscode.ViewColumn.Active,
       {
         enableScripts: true,
@@ -207,7 +207,7 @@ export class PoolWebviewPanel implements vscode.Disposable {
   <meta charset="UTF-8" />
   <meta http-equiv="Content-Security-Policy" content="${csp}" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>CodeBuddy 账号池</title>
+  <title>WorkBuddy Code Account Pool</title>
   <style nonce="${nonce}">
     :root {
       --bg: var(--vscode-editor-background);
@@ -680,7 +680,7 @@ export class PoolWebviewPanel implements vscode.Disposable {
       // Header
       html += '<div class="header">';
       html += '<div class="title-wrap">';
-      html += '<h1 class="title">⚡ CodeBuddy 账号池</h1>';
+      html += '<h1 class="title">⚡ WorkBuddy Code 账号池</h1>';
       if (state.busyAction) {
         html += '<span class="busy-pill"><span class="spinner"></span>' + esc(state.busyAction) + '</span>';
       } else if (state.lastRefreshAtMs) {
@@ -767,7 +767,7 @@ export class PoolWebviewPanel implements vscode.Disposable {
       // Account Cards
       if (filtered.length === 0) {
         html += '<div class="empty-state">';
-        html += '<div style="font-size:15px;font-weight:600;margin-bottom:6px">暂无匹配的 CodeBuddy 账号</div>';
+        html += '<div style="font-size:15px;font-weight:600;margin-bottom:6px">暂无匹配的 WorkBuddy Code 账号</div>';
         html += '<div class="subtitle">点击上方「🔍 同步本机登录」直接读取当前 VS Code 登录态，或点击「📱 国内扫码添加」添加多个账号。</div>';
         html += '</div>';
       } else {

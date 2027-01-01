@@ -1,16 +1,20 @@
-> Language / 语言: **中文** | [English](https://github.com/SeaMonster2019/codebuddy-pool/blob/main/MARKETPLACE_EN.md)
+> Language / 语言: **中文** | [English](https://github.com/SeaMonster2019/workbuddy-code-account-pool/blob/main/MARKETPLACE_EN.md)
+
+> ⚠️ **第三方声明**：本扩展为第三方工具，与腾讯云 WorkBuddy Code 官方无关联；历史名称 CodeBuddy 仅用于说明兼容旧版本。
 
 <p align="center">
-  <img src="resources/icon.png" alt="CodeBuddy Pool" width="128" />
+  <img src="resources/icon.png" alt="WorkBuddy Code Account Pool" width="128" />
 </p>
 
-# CodeBuddy Account Pool
+# WorkBuddy Code Account Pool
 
-把 CodeBuddy / WorkBuddy 的多个账号统一管理在 VS Code 里：实时查看积分、临期提醒、无感切换、自动签到，以及 Buddy 自动旅行托管。
+第三方非官方工具：把 WorkBuddy Code 的多个账号统一管理在 VS Code 里——实时查看积分、临期提醒、无感切换、自动签到，以及 Buddy 自动旅行托管。与腾讯云 WorkBuddy Code 官方无关联。
 
 ## 核心能力
 
-- **账号池统一管理**：同步本机已登录的 CodeBuddy / WorkBuddy 账号，也支持扫码、网页登录、手动 Token 和 JSON 导入导出。
+> 自动化任务默认关闭，需用户在设置中显式开启。
+
+- **账号池统一管理**：同步本机已登录的 WorkBuddy Code（含旧版 CodeBuddy）账号，也支持扫码、网页登录、手动 Token 和 JSON 导入导出。
 - **实时积分展示**：状态栏常驻显示当前账号与剩余积分，3 天内临期积分高亮提醒。
 - **无感热切换**：点击「切换使用」即可切换当前 VS Code 会话，无需重启窗口。
 - **网页中心直达**：使用缓存凭据换取一次性登录码，打开网页界面中心时自动切换到对应账号，不再显示上一个浏览器登录用户。
@@ -50,8 +54,8 @@
 
 | 设置项 | 默认值 | 说明 |
 | --- | --- | --- |
-| `codebuddyPool.autoCheckin` | `true` | 每日自动签到 |
-| `codebuddyPool.autoTravel` | `true` | 自动领奖并派出旅行 |
+| `codebuddyPool.autoCheckin` | `false` | 每日自动签到（默认关闭，需手动开启） |
+| `codebuddyPool.autoTravel` | `false` | 自动领奖并派出旅行（默认关闭，需手动开启） |
 | `codebuddyPool.autoRedeemGrowth` | `false` | 自动兑换连签里程碑 |
 | `codebuddyPool.renewOnStartup` | `false` | 启动时用 refreshToken 换新 accessToken 延长有效期 |
 | `codebuddyPool.refreshIntervalMinutes` | `30` | 后台轮询间隔，设为 `0` 关闭 |
@@ -63,14 +67,14 @@
 
 ## 链接
 
-- 项目仓库：https://github.com/SeaMonster2019/codebuddy-pool
-- 问题反馈：https://github.com/SeaMonster2019/codebuddy-pool/issues
-- 版本下载：https://github.com/SeaMonster2019/codebuddy-pool/releases
+- 项目仓库：https://github.com/SeaMonster2019/workbuddy-code-account-pool
+- 问题反馈：https://github.com/SeaMonster2019/workbuddy-code-account-pool/issues
+- 版本下载：https://github.com/SeaMonster2019/workbuddy-code-account-pool/releases
 
-本项目不是 CodeBuddy / WorkBuddy 官方产品，仅供个人学习与效率工具研究使用。
+本扩展为第三方工具，与腾讯云 WorkBuddy Code 官方无关联；历史名称 CodeBuddy 仅用于说明兼容旧版本，仅供个人学习与效率工具研究使用。
 
 ## 支持项目
 
-如果这个插件对你有帮助，欢迎前往 [GitHub 仓库](https://github.com/SeaMonster2019/codebuddy-pool) 点亮一个 ⭐ Star，你的支持是我持续维护的动力！
+如果这个插件对你有帮助，欢迎前往 [GitHub 仓库](https://github.com/SeaMonster2019/workbuddy-code-account-pool) 点亮一个 ⭐ Star，你的支持是我持续维护的动力！
 
-[![Star on GitHub](https://img.shields.io/github/stars/SeaMonster2019/codebuddy-pool.svg?style=social&label=Star)](https://github.com/SeaMonster2019/codebuddy-pool)
+[![Star on GitHub](https://img.shields.io/github/stars/SeaMonster2019/workbuddy-code-account-pool.svg?style=social&label=Star)](https://github.com/SeaMonster2019/workbuddy-code-account-pool)

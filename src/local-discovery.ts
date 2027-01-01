@@ -109,7 +109,7 @@ export function credentialFromManualToken(
   const claims = decodeJwtClaims(trimmed);
   const uid = claims.sub || claims.uin || claims.preferredUsername || '';
   if (!uid) {
-    throw new Error('无法从该 Token 解析出账号身份（sub/uin），请确认粘贴的是有效的 CodeBuddy JWT AccessToken');
+    throw new Error('无法从该 Token 解析出账号身份（sub/uin），请确认粘贴的是有效的 WorkBuddy Code JWT AccessToken');
   }
   const nickname = claims.nickname || claims.preferredUsername;
   const domain = domainHint.trim() || claims.domain || 'www.codebuddy.cn';

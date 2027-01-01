@@ -22,7 +22,7 @@ function buildStatusBarTooltip(view: PoolFullStateView): vscode.MarkdownString {
 
   const active = view.activeAccount;
   if (!active) {
-    md.appendMarkdown('### ⚡ CodeBuddy 账号池\n\n');
+    md.appendMarkdown('### ⚡ WorkBuddy Code 账号池\n\n');
     md.appendMarkdown('当前尚未添加账号。点击角标打开管理窗口，一键同步本机登录或扫码添加账号。\n\n');
     md.appendMarkdown(
       '[打开管理窗口](command:codebuddyPool.openPanel) · [同步本机账号](command:codebuddyPool.syncLocal)'
@@ -93,9 +93,9 @@ function buildStatusBarTooltip(view: PoolFullStateView): vscode.MarkdownString {
   );
   md.appendMarkdown(
     '[打开账号池窗口](command:codebuddyPool.openPanel) · ' +
-      '[快速换号](command:codebuddyPool.quickSwitch) · ' +
-      '[切到最优号](command:codebuddyPool.switchBest) · ' +
-      '[立即刷新](command:codebuddyPool.refreshAll)'
+    '[快速换号](command:codebuddyPool.quickSwitch) · ' +
+    '[切到最优号](command:codebuddyPool.switchBest) · ' +
+    '[立即刷新](command:codebuddyPool.refreshAll)'
   );
   return md;
 }
@@ -109,7 +109,7 @@ function updateStatusBar(item: vscode.StatusBarItem, view: PoolFullStateView): v
     item.text = `$(sync~spin) ${creditPart}`;
     item.backgroundColor = undefined;
   } else if (!active) {
-    item.text = '$(key) CB 账号池';
+    item.text = '$(key) 账号池';
     item.backgroundColor = undefined;
   } else if (active.authRejected) {
     item.text = `$(warning) ${compact ? '失效' : `${active.name} · 失效`}`;
@@ -172,8 +172,8 @@ async function showQuickSwitchPicker(
   );
 
   const picked = await vscode.window.showQuickPick(items, {
-    title: 'CodeBuddy 快速切换账号',
-    placeHolder: '选择要切换的 CodeBuddy 账号，或打开完整管理窗口',
+    title: 'WorkBuddy Code 快速切换账号',
+    placeHolder: '选择要切换的 WorkBuddy Code 账号，或打开完整管理窗口',
   });
   if (!picked) return;
 
@@ -189,7 +189,7 @@ async function showQuickSwitchPicker(
 }
 
 export async function activate(context: vscode.ExtensionContext): Promise<void> {
-  const logChannel = vscode.window.createOutputChannel('CodeBuddy Account Pool');
+  const logChannel = vscode.window.createOutputChannel('WorkBuddy Code Account Pool');
   context.subscriptions.push(logChannel);
 
   const manager = new AccountPoolManager(context, logChannel);
@@ -198,7 +198,7 @@ export async function activate(context: vscode.ExtensionContext): Promise<void> 
 
   const statusBar = vscode.window.createStatusBarItem(vscode.StatusBarAlignment.Right, 101);
   statusBar.command = 'codebuddyPool.openPanel';
-  statusBar.name = 'CodeBuddy Account Pool';
+  statusBar.name = 'WorkBuddy Code Account Pool';
   context.subscriptions.push(statusBar);
 
   context.subscriptions.push(
@@ -246,8 +246,8 @@ export async function activate(context: vscode.ExtensionContext): Promise<void> 
     vscode.commands.registerCommand('codebuddyPool.oauthLogin', async () => {
       const regionPick = await vscode.window.showQuickPick(
         [
-          { label: '国内版 (CodeBuddy CN / WorkBuddy CN) — 扫码登录', region: 'cn' as const },
-          { label: '国际版 (WorkBuddy AI / CodeBuddy AI) — 网页登录', region: 'global' as const },
+          { label: '国内版 (WorkBuddy CN / 原 CodeBuddy CN) — 扫码登录', region: 'cn' as const },
+          { label: '国际版 (WorkBuddy AI / 原 CodeBuddy AI) — 网页登录', region: 'global' as const },
         ],
         { title: '选择要登录添加的账号区域' }
       );

@@ -1,14 +1,18 @@
-> Language / 语言: [中文](https://github.com/SeaMonster2019/codebuddy-pool/blob/main/MARKETPLACE.md) | **English**
+> Language / 语言: [中文](https://github.com/SeaMonster2019/workbuddy-code-account-pool/blob/main/MARKETPLACE.md) | **English**
+
+> ⚠️ **Third-party notice**: This is an unofficial third-party extension, not affiliated with Tencent Cloud WorkBuddy Code. "CodeBuddy" is used only to describe compatibility with older versions.
 
 <p align="center">
-  <img src="resources/icon.png" alt="CodeBuddy Pool" width="128" />
+  <img src="resources/icon.png" alt="WorkBuddy Code Account Pool" width="128" />
 </p>
 
-# CodeBuddy Account Pool
+# WorkBuddy Code Account Pool
 
-Manage multiple CodeBuddy / WorkBuddy accounts in VS Code: live credit monitoring, expiry reminders, seamless switching, automatic check-in, plus automated Buddy travel.
+Unofficial third-party tool: manage multiple WorkBuddy Code accounts in VS Code — live credit monitoring, expiry reminders, seamless switching, automatic check-in, plus automated Buddy travel. Not affiliated with Tencent Cloud WorkBuddy Code.
 
 ## Key Features
+
+> Automation tasks are disabled by default and must be explicitly enabled in settings.
 
 - **Unified account pool**: Sync accounts already logged in on this machine, and also add accounts via QR-code sign-in, web sign-in, manual tokens, and JSON import/export.
 - **Live credit display**: The status bar always shows the current account and remaining credits, with highlights for credits expiring within 3 days.
@@ -52,8 +56,8 @@ The commands are titled in Chinese in the extension; the descriptions below are 
 
 | Setting | Default | Description |
 | --- | --- | --- |
-| `codebuddyPool.autoCheckin` | `true` | Daily automatic check-in |
-| `codebuddyPool.autoTravel` | `true` | Automatically claim rewards and dispatch the next trip |
+| `codebuddyPool.autoCheckin` | `false` | Daily automatic check-in (disabled by default) |
+| `codebuddyPool.autoTravel` | `false` | Automatically claim rewards and dispatch the next trip (disabled by default) |
 | `codebuddyPool.autoRedeemGrowth` | `false` | Automatic redemption of streak milestone rewards |
 | `codebuddyPool.renewOnStartup` | `false` | Exchange the refreshToken for a new accessToken on startup to extend account validity |
 | `codebuddyPool.refreshIntervalMinutes` | `30` | Background polling interval in minutes; set to `0` to disable |
@@ -65,14 +69,14 @@ All credentials are stored in VS Code's `SecretStorage`. This extension does not
 
 ## Links
 
-- Repository: https://github.com/SeaMonster2019/codebuddy-pool
-- Issues: https://github.com/SeaMonster2019/codebuddy-pool/issues
-- Downloads: https://github.com/SeaMonster2019/codebuddy-pool/releases
+- Repository: https://github.com/SeaMonster2019/workbuddy-code-account-pool
+- Issues: https://github.com/SeaMonster2019/workbuddy-code-account-pool/issues
+- Downloads: https://github.com/SeaMonster2019/workbuddy-code-account-pool/releases
 
-This extension is not an official CodeBuddy / WorkBuddy product and is intended only for personal learning and productivity research.
+This is an unofficial third-party extension, not affiliated with Tencent Cloud WorkBuddy Code. "CodeBuddy" is used only to describe compatibility with older versions, and the extension is intended only for personal learning and productivity research.
 
 ## Support This Project
 
-If this extension has been helpful to you, please give it a ⭐ Star on the [GitHub repository](https://github.com/SeaMonster2019/codebuddy-pool). Your support keeps the project going!
+If this extension has been helpful to you, please give it a ⭐ Star on the [GitHub repository](https://github.com/SeaMonster2019/workbuddy-code-account-pool). Your support keeps the project going!
 
-[![Star on GitHub](https://img.shields.io/github/stars/SeaMonster2019/codebuddy-pool.svg?style=social&label=Star)](https://github.com/SeaMonster2019/codebuddy-pool)
+[![Star on GitHub](https://img.shields.io/github/stars/SeaMonster2019/workbuddy-code-account-pool.svg?style=social&label=Star)](https://github.com/SeaMonster2019/workbuddy-code-account-pool)
