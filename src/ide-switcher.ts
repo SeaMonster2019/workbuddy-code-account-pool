@@ -96,7 +96,7 @@ export function buildCodingCopilotSession(
   };
 }
 
-/** Query the live account currently active inside VS Code's CodeBuddy extension. */
+/** Query the live account currently active inside VS Code's WorkBuddy Code extension. */
 export async function getActiveIdeAccountInfo(): Promise<CodingCopilotAccountInfo | undefined> {
   try {
     const ext = vscode.extensions.getExtension(CODING_COPILOT_EXT_ID);
@@ -125,7 +125,7 @@ export async function switchIdeToAccount(
   if (!ext) {
     return {
       ok: false,
-      error: '未检测到安装 Tencent Cloud CodeBuddy 扩展 (Tencent-Cloud.coding-copilot)，已仅在本账号池内标记当前账号',
+        error: '未检测到安装 Tencent Cloud WorkBuddy Code 扩展 (Tencent-Cloud.coding-copilot)，已仅在本账号池内标记当前账号',
     };
   }
 
@@ -139,7 +139,7 @@ export async function switchIdeToAccount(
     if (!applied) {
       return {
         ok: false,
-        error: 'CodeBuddy 扩展未确认接收新会话（返回 false），请确认扩展版本支持热切换',
+        error: 'WorkBuddy Code 扩展未确认接收新会话（返回 false），请确认扩展版本支持热切换',
       };
     }
 
@@ -147,7 +147,7 @@ export async function switchIdeToAccount(
       vscode.commands.executeCommand<CodingCopilotAccountInfo | null>(CMD_GET_ACCOUNT_INFO)
     ).catch(() => null);
     log?.(
-      `[switch] Hot-switched CodeBuddy to uid=${cred.uid} (verified=${verified?.uid ?? 'n/a'})`
+      `[switch] Hot-switched WorkBuddy Code to uid=${cred.uid} (verified=${verified?.uid ?? 'n/a'})`
     );
     const expectedUids = new Set(
       [cred.uid, cred.uin, ...(cred.rawAccounts ?? []).map((a) => a.uid)].filter(
@@ -157,13 +157,13 @@ export async function switchIdeToAccount(
     if (verified?.uid && !expectedUids.has(verified.uid)) {
       return {
         ok: false,
-        error: `切换未生效：CodeBuddy 当前账号仍为 ${verified.uid}，期望 ${cred.uid}`,
+        error: `切换未生效：WorkBuddy Code 当前账号仍为 ${verified.uid}，期望 ${cred.uid}`,
       };
     }
     return { ok: true };
   } catch (err: unknown) {
     const message = err instanceof Error ? err.message : String(err);
-    log?.(`[switch] Failed to hot-switch CodeBuddy: ${message}`);
+    log?.(`[switch] Failed to hot-switch WorkBuddy Code: ${message}`);
     return { ok: false, error: message };
   }
 }

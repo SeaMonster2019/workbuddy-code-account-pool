@@ -1,24 +1,26 @@
 > 语言 / Language: **中文** | [English](README_EN.md)
 
+> ⚠️ **第三方声明**：本扩展为第三方工具，与腾讯云 WorkBuddy Code 官方无关联、未经官方授权；历史名称 CodeBuddy 仅用于说明兼容旧版本。
+
 <p align="center">
-  <img src="resources/codebuddy-pool-icon-v2.png" alt="CodeBuddy Pool" width="128" />
+  <img src="resources/codebuddy-pool-icon-v2.png" alt="WorkBuddy Code Account Pool" width="128" />
 </p>
 
-# CodeBuddy Pool
+# WorkBuddy Code Account Pool
 
 [![VS Code](https://img.shields.io/badge/Visual%20Studio%20Code-%5E1.85-007ACC?logo=visualstudiocode&logoColor=white)](https://code.visualstudio.com/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
-[![GitHub](https://img.shields.io/badge/github-SeaMonster2019%2Fcodebuddy--pool-blue)](https://github.com/SeaMonster2019/codebuddy-pool)
-[![Build and Release](https://github.com/SeaMonster2019/codebuddy-pool/actions/workflows/publish.yml/badge.svg)](https://github.com/SeaMonster2019/codebuddy-pool/actions/workflows/publish.yml)
-[![Releases](https://img.shields.io/github/v/release/SeaMonster2019/codebuddy-pool?include_prereleases)](https://github.com/SeaMonster2019/codebuddy-pool/releases)
+[![GitHub](https://img.shields.io/badge/github-SeaMonster2019%2Fworkbuddy--code--account--pool-blue)](https://github.com/SeaMonster2019/workbuddy-code-account-pool)
+[![Build and Release](https://github.com/SeaMonster2019/workbuddy-code-account-pool/actions/workflows/publish.yml/badge.svg)](https://github.com/SeaMonster2019/workbuddy-code-account-pool/actions/workflows/publish.yml)
+[![Releases](https://img.shields.io/github/v/release/SeaMonster2019/workbuddy-code-account-pool?include_prereleases)](https://github.com/SeaMonster2019/workbuddy-code-account-pool/releases)
 
-轻量、专注的 **VS Code CodeBuddy / WorkBuddy 多账号池管理扩展**。把本机已登录账号、扫码新增账号和手动 Token 统一收纳到一个面板里，提供积分监控、临期提醒、无感切换、自动签到与 Buddy 自动旅行。
+轻量、专注的 **VS Code WorkBuddy Code 多账号池管理扩展（第三方非官方工具）**。把本机已登录账号、扫码新增账号和手动 Token 统一收纳到一个面板里，提供积分监控、临期提醒、无感切换、自动签到与 Buddy 自动旅行。
 
 ## 功能特性
 
 ### 账号池管理
 
-- **本机同步**：自动扫描本机 VS Code / Cursor / Trae / CodeBuddy IDE 与 WorkBuddy 桌面端的已登录账号并导入。
+- **本机同步**：自动扫描本机 VS Code / Cursor / Trae / WorkBuddy Code IDE（原 CodeBuddy IDE）与 WorkBuddy 桌面端的已登录账号并导入。
 - **多种添加方式**：支持国内版扫码登录、国际版网页登录、手动粘贴 JWT、以及兼容 `dsh-connect-workbuddy` 的 JSON 导入导出。
 - **安全存储**：所有凭据保存在 VS Code `SecretStorage` 中，不内置、不上传、不共享任何账号凭据。
 - **一键切换**：热切换当前 VS Code 会话，无需重启或重载窗口。
@@ -33,6 +35,8 @@
 
 ### 自动签到与 Buddy 旅行
 
+> 以下自动化任务默认关闭，需在设置中显式开启。
+
 - **每日自动签到**：启动及后台定时为入池的国内个人账号签到，先查状态，已签到不重复写请求。
 - **自动旅行**：自动领取已完成旅行奖励并派出下一趟，内置到站唤醒定时器，按最早到站时间精准收菜再出发。
 - **成长奖励**：可选自动兑换 7/14/28 天连续签到里程碑奖励。
@@ -42,7 +46,7 @@
 
 ### 方式一：从 VSIX 安装
 
-官方安装包发布在 [Releases](https://github.com/SeaMonster2019/codebuddy-pool/releases) 页面，下载最新的 `codebuddy-pool-*.vsix`，然后在 VS Code 中：
+本项目发布的安装包在 [Releases](https://github.com/SeaMonster2019/workbuddy-code-account-pool/releases) 页面，下载最新的 `codebuddy-pool-*.vsix`，然后在 VS Code 中：
 
 1. 打开扩展视图（`Ctrl+Shift+X`）
 2. 点击右上角 `...`
@@ -68,7 +72,7 @@ npm run package
 
 ## 市场发布
 
-扩展已发布到以下市场，可直接在对应编辑器的扩展市场搜索 **CodeBuddy Pool** 并安装：
+扩展已发布到以下市场，可直接在对应编辑器的扩展市场搜索 **WorkBuddy Code Account Pool** 并安装：
 
 | 市场 | 适用编辑器 |
 | --- | --- |
@@ -78,7 +82,7 @@ npm run package
 ## 快速使用
 
 1. 点击右下角状态栏角标，打开账号池管理窗口。
-2. 点击「同步本机登录」导入当前机器上已有的 CodeBuddy / WorkBuddy 账号。
+2. 点击「同步本机登录」导入当前机器上已有的 WorkBuddy Code（含旧版 CodeBuddy）账号。
 3. 勾选需要纳入自动化任务的账号（批量签到 / 批量旅行 / 后台轮询只作用于入池账号）。
 4. 点击账号卡片上的「切换使用」即可热切换；点击「签到」「旅行」可立即执行对应操作。
 
@@ -86,23 +90,23 @@ npm run package
 
 | 命令 | 说明 |
 | --- | --- |
-| `CodeBuddy Pool: 打开账号池管理窗口` | 打开完整管理面板 |
-| `CodeBuddy Pool: 快速切换账号 (QuickPick)` | 弹出账号快速切换列表 |
-| `CodeBuddy Pool: 一键切换到最优账号（临期/高分优先）` | 按临期和积分规则切换 |
-| `CodeBuddy Pool: 打开当前账号的网页界面中心` | 用当前账号缓存信息打开网页中心（自动切换网页登录态） |
-| `CodeBuddy Pool: 刷新所有账号积分与状态` | 刷新全部账号并触发自动任务 |
-| `CodeBuddy Pool: 一键签到所有池内账号` | 批量签到 |
-| `CodeBuddy Pool: 一键执行所有池内账号旅行（自动领奖+出发）` | 批量领奖并派出 |
-| `CodeBuddy Pool: 从本机 VS Code / 桌面端同步已登录账号` | 重新扫描本机登录态 |
-| `CodeBuddy Pool: 扫码 / 网页登录添加新账号` | 添加国内或国际账号 |
-| `CodeBuddy Pool: 显示运行日志` | 打开输出频道排查问题 |
+| `WorkBuddy Code Pool: 打开账号池管理窗口` | 打开完整管理面板 |
+| `WorkBuddy Code Pool: 快速切换账号 (QuickPick)` | 弹出账号快速切换列表 |
+| `WorkBuddy Code Pool: 一键切换到最优账号（临期/高分优先）` | 按临期和积分规则切换 |
+| `WorkBuddy Code Pool: 打开当前账号的网页界面中心` | 用当前账号缓存信息打开网页中心（自动切换网页登录态） |
+| `WorkBuddy Code Pool: 刷新所有账号积分与状态` | 刷新全部账号并触发自动任务 |
+| `WorkBuddy Code Pool: 一键签到所有池内账号` | 批量签到 |
+| `WorkBuddy Code Pool: 一键执行所有池内账号旅行（自动领奖+出发）` | 批量领奖并派出 |
+| `WorkBuddy Code Pool: 从本机 VS Code / 桌面端同步已登录账号` | 重新扫描本机登录态 |
+| `WorkBuddy Code Pool: 扫码 / 网页登录添加新账号` | 添加国内或国际账号 |
+| `WorkBuddy Code Pool: 显示运行日志` | 打开输出频道排查问题 |
 
 ## 配置项
 
 | 配置项 | 默认值 | 说明 |
 | --- | --- | --- |
-| `codebuddyPool.autoCheckin` | `true` | 每日自动签到 |
-| `codebuddyPool.autoTravel` | `true` | 自动领奖并派出旅行 |
+| `codebuddyPool.autoCheckin` | `false` | 每日自动签到（默认关闭，需手动开启） |
+| `codebuddyPool.autoTravel` | `false` | 自动领奖并派出旅行（默认关闭，需手动开启） |
 | `codebuddyPool.autoRedeemGrowth` | `false` | 自动兑换连签里程碑奖励 |
 | `codebuddyPool.renewOnStartup` | `false` | 启动时用 refreshToken 换取新 accessToken 以延长账号有效期 |
 | `codebuddyPool.refreshIntervalMinutes` | `30` | 后台轮询间隔，设为 `0` 关闭 |
@@ -127,8 +131,6 @@ npm run package
 ## 致谢
 
 - 本项目参考了 [dingminhua/dsh-connect-workbuddy](https://github.com/dingminhua/dsh-connect-workbuddy) 的账号迁移格式与排序思路。
-- 图标基于 CodeBuddy 官网头像做紫色渐变魔改，保留官方狐狸造型。
-
 ## 风险提示与免责声明
 
-本扩展仅供个人学习与效率工具研究使用，通过本机用户自有的 CodeBuddy / WorkBuddy 登录凭据访问对应接口。本项目不是 CodeBuddy / WorkBuddy 官方产品，也不内置、不上传、不共享任何账号凭据。请自行评估调用非官方接口的风险。
+本扩展为第三方工具，与腾讯云 WorkBuddy Code 官方无关联、未经官方授权；历史名称 CodeBuddy 仅用于说明兼容旧版本。本扩展仅供个人学习与效率工具研究使用，通过本机用户自有的 WorkBuddy Code 登录凭据访问对应接口，也不内置、不上传、不共享任何账号凭据。请自行评估调用非官方接口的风险。

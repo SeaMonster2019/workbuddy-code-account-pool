@@ -1,19 +1,19 @@
 {
   "name": "codebuddy-pool",
-  "displayName": "CodeBuddy Account Pool",
-  "description": "CodeBuddy / WorkBuddy 账号池：积分监控、无感切换、自动签到与 Buddy 旅行托管 | Account pool: credits, switching, check-in & Buddy travel",
-  "version": "0.1.7",
+  "displayName": "WorkBuddy Code Account Pool",
+  "description": "WorkBuddy Code 账号池：积分监控、无感切换、自动签到与 Buddy 旅行托管 | Account pool for WorkBuddy Code: credits, switching, check-in & Buddy travel",
+  "version": "0.1.8",
   "publisher": "codebuddy-pool",
   "license": "MIT",
   "icon": "resources/icon.png",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/SeaMonster2019/codebuddy-pool.git"
+    "url": "git+https://github.com/SeaMonster2019/workbuddy-code-account-pool.git"
   },
   "bugs": {
-    "url": "https://github.com/SeaMonster2019/codebuddy-pool/issues"
+    "url": "https://github.com/SeaMonster2019/workbuddy-code-account-pool/issues"
   },
-  "homepage": "https://github.com/SeaMonster2019/codebuddy-pool#readme",
+  "homepage": "https://github.com/SeaMonster2019/workbuddy-code-account-pool#readme",
   "engines": {
     "vscode": "^1.85.0"
   },
@@ -21,7 +21,7 @@
     "Other"
   ],
   "keywords": [
-    "codebuddy",
+    "workbuddy code",
     "workbuddy",
     "account pool",
     "checkin",
@@ -41,66 +41,66 @@
       {
         "command": "codebuddyPool.openPanel",
         "title": "打开账号池管理窗口",
-        "category": "CodeBuddy Pool"
+        "category": "WorkBuddy Code Pool"
       },
       {
         "command": "codebuddyPool.quickSwitch",
         "title": "快速切换账号 (QuickPick)",
-        "category": "CodeBuddy Pool"
+        "category": "WorkBuddy Code Pool"
       },
       {
         "command": "codebuddyPool.switchBest",
         "title": "一键切换到最优账号（临期/高分优先）",
-        "category": "CodeBuddy Pool"
+        "category": "WorkBuddy Code Pool"
       },
       {
         "command": "codebuddyPool.openWebCenter",
         "title": "打开当前账号的网页界面中心",
-        "category": "CodeBuddy Pool"
+        "category": "WorkBuddy Code Pool"
       },
       {
         "command": "codebuddyPool.refreshAll",
         "title": "刷新所有账号积分与状态",
-        "category": "CodeBuddy Pool"
+        "category": "WorkBuddy Code Pool"
       },
       {
         "command": "codebuddyPool.checkinAll",
         "title": "一键签到所有池内账号",
-        "category": "CodeBuddy Pool"
+        "category": "WorkBuddy Code Pool"
       },
       {
         "command": "codebuddyPool.travelAll",
         "title": "一键执行所有池内账号旅行（自动领奖+出发）",
-        "category": "CodeBuddy Pool"
+        "category": "WorkBuddy Code Pool"
       },
       {
         "command": "codebuddyPool.syncLocal",
         "title": "从本机 VS Code / 桌面端同步已登录账号",
-        "category": "CodeBuddy Pool"
+        "category": "WorkBuddy Code Pool"
       },
       {
         "command": "codebuddyPool.oauthLogin",
         "title": "扫码 / 网页登录添加新账号",
-        "category": "CodeBuddy Pool"
+        "category": "WorkBuddy Code Pool"
       },
       {
         "command": "codebuddyPool.showLogs",
         "title": "显示运行日志",
-        "category": "CodeBuddy Pool"
+        "category": "WorkBuddy Code Pool"
       }
     ],
     "configuration": {
-      "title": "CodeBuddy Account Pool",
+      "title": "WorkBuddy Code Account Pool",
       "properties": {
         "codebuddyPool.autoCheckin": {
           "type": "boolean",
-          "default": true,
-          "description": "每日自动为勾选入池的国内个人账号执行签到（先查状态，已签不重复请求）"
+          "default": false,
+          "description": "每日自动为勾选入池的国内个人账号执行签到（先查状态，已签不重复请求；默认关闭，需手动开启）"
         },
         "codebuddyPool.autoTravel": {
           "type": "boolean",
-          "default": true,
-          "description": "自动为勾选入池的账号领取已完成旅行积分并派出新一趟旅行（支持到点自动收菜再出发）"
+          "default": false,
+          "description": "自动为勾选入池的账号领取已完成旅行积分并派出新一趟旅行（支持到点自动收菜再出发；默认关闭，需手动开启）"
         },
         "codebuddyPool.autoRedeemGrowth": {
           "type": "boolean",
